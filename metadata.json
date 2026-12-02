@@ -1,0 +1,6 @@
+{
+  "name": "Two-Ray Lab",
+  "description": "Interactive Two-Ray Ground Reflection RF propagation studio with engineering graph paper, manual plotting mode, scaled direct and reflected ray geometry, link calculator, and formula chart.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
